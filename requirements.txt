@@ -37,3 +37,4 @@ ipywidgets  # https://github.com/stsievert/salmon/issues/140
 starlette_exporter
 starlette_prometheus
 ollama
+plotly
